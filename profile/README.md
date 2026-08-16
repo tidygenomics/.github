@@ -9,7 +9,6 @@
   <a href="https://github.com/loukesio"><img src="https://img.shields.io/badge/maintainer-loukesio-2B7A78?style=flat-square" alt="Maintainer"></a>
   <a href="https://orcid.org/0000-0001-6418-4652"><img src="https://img.shields.io/badge/ORCID-0000--0001--6418--4652-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID"></a>
   <img src="https://img.shields.io/badge/language-R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R">
-  <img src="https://img.shields.io/badge/license-MIT-lightgrey?style=flat-square" alt="MIT">
 </p>
 
 ---
@@ -24,7 +23,7 @@ Everything here is plain R, tested, documented, and free.
 
 <br>
 
-## 📊 Visualisation
+## Visualisation
 
 Building figures from tidy data frames, using the ggplot2 grammar.
 
@@ -36,7 +35,7 @@ Building figures from tidy data frames, using the ggplot2 grammar.
 
 <br>
 
-## 🧬 Sequences & barcodes
+## Sequences and barcodes
 
 Getting from raw reads to something you can actually plot.
 
@@ -48,22 +47,22 @@ Getting from raw reads to something you can actually plot.
 
 <br>
 
-## 🎨 Design layer
+## Design layer
 
 | Package | What it does | Status |
 |---|---|---|
-| **[ltc](https://github.com/loukesio/ltc-color-palettes)** | Artistic and nature-inspired colour palettes for R. Not a genomics package — it's the shared palette layer the plots above are designed against, so figures from different packages sit together in one manuscript. | [![CRAN](https://www.r-pkg.org/badges/version/ltc)](https://cran.r-project.org/package=ltc) [![downloads](https://cranlogs.r-pkg.org/badges/grand-total/ltc)](https://cran.r-project.org/package=ltc) |
+| **[ltc](https://github.com/loukesio/ltc-color-palettes)** | Artistic and nature-inspired colour palettes for R. Not a genomics package — it is the shared palette layer the plots above are designed against, so figures from different packages sit together in one manuscript. | [![CRAN](https://www.r-pkg.org/badges/version/ltc)](https://cran.r-project.org/package=ltc) [![downloads](https://cranlogs.r-pkg.org/badges/grand-total/ltc)](https://cran.r-project.org/package=ltc) |
 
 <br>
 
-## 🚧 In development
+## In development
 
 - **[ggsynteny](https://github.com/loukesio/ggsynteny)** — synteny visualisations with curved connections across multiple species. Currently a working script, being packaged.
-- **tidygenomics-plot-atlas** — a teaching atlas of data visualisation for the life sciences, in R and Python. Private while it's being built.
+- **tidygenomics-plot-atlas** — a teaching atlas of data visualisation for the life sciences, in R and Python. Private while it is being built.
 
 <br>
 
-## 📦 Install
+## Install
 
 Released versions from CRAN:
 
@@ -79,23 +78,23 @@ remotes::install_github("loukesio/ggvolc")     # volcano plots
 remotes::install_github("loukesio/gwasplot")   # GWAS plots
 remotes::install_github("loukesio/ggvmap")     # Voronoi treemaps
 remotes::install_github("loukesio/barbac")     # barcode lineages
-remotes::install_github("loukesio/blastar")    # alignments & trees
+remotes::install_github("loukesio/blastar")    # alignments and trees
 ```
 
 <br>
 
-## 🤝 Contributing
+## Contributing
 
 Bug reports and feature requests belong on the issue tracker of the individual package —
-each repository above links to its own. Pull requests are welcome; if you're planning
+each repository above links to its own. Pull requests are welcome; if you are planning
 something substantial, open an issue first so we can talk it through.
 
 <br>
 
-## 📮 Contact
+## Contact
 
 Maintained by **[Loukas Theodosiou](https://github.com/loukesio)**
 ([ORCID](https://orcid.org/0000-0001-6418-4652)) at the Max Planck Institute for
 Evolutionary Biology.
 
-If one of these packages was useful in your work, a citation or a star is genuinely appreciated.
+If one of these packages was useful in your work, a citation or a star is appreciated.
